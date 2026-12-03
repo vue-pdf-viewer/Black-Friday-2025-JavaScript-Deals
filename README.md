@@ -55,6 +55,7 @@
 | 3  | [Mailtrap](https://mailtrap.io/) | Platform for testing and sending reliable emails. | 40% OFF with `TRAP40BF` | 24-Nov – 5-Dec |
 | 4  | [MailerLite](https://www.mailerlite.com/) | Easy email automation and landing pages for startups. | 25% OFF annual plans | 18-Nov – 16-Dec |
 | 5  | [Mailchimp](https://mailchimp.com/) | AI-powered marketing automation platform. | 40% OFF with `MCBF2025` | 25-Nov – 30-Nov |
+| 6  | [Taskade](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a hosted CRM, client portal, or booking app; Taskade EVE runs agents, tasks, and automations in one workspace. | 30% OFF first year with `CYBER` (yearly plans, new subscribers) | Now – 31-Dec-2026 |
 
 ## 🔒 Hosting & Security
 
